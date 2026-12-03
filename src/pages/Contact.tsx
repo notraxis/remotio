@@ -71,7 +71,7 @@ export default function Contact() {
             <p>{t('contact.cta.text')}</p>
             <div className="button-row">
               <Link className="button button--primary" to="/termine">
-                {t('common.termin')} <span aria-hidden="true">↗</span>
+                {t('common.termin')}
               </Link>
               <Link className="text-link" to="/leistungen">
                 {t('common.leistungen')} <span aria-hidden="true">→</span>

@@ -130,7 +130,7 @@ h3 {
 }
 
 .section {
-  padding-block: clamp(3.5rem, 5.5vw, 5.5rem);
+  padding-block: clamp(2.25rem, 4vw, 3.5rem);
 }
 
 .section--tint {
@@ -398,14 +398,14 @@ h3 {
 .site-footer {
   background: var(--graphite);
   color: var(--shell);
-  padding-top: clamp(3rem, 5vw, 4.5rem);
+  padding-top: clamp(2.25rem, 4vw, 3.5rem);
 }
 
 .site-footer__top {
   display: grid;
   grid-template-columns: minmax(18rem, 1.6fr) 0.6fr 1fr;
   gap: 3rem;
-  padding-bottom: clamp(3rem, 5vw, 4.5rem);
+  padding-bottom: clamp(2.25rem, 4vw, 3.5rem);
 }
 
 .site-footer__brand p {
@@ -430,6 +430,7 @@ h3 {
 
 .site-footer__label {
   margin-bottom: 1.1rem;
+  color: rgba(249, 247, 245, 0.72);
 }
 
 .site-footer__label--social {
@@ -440,6 +441,10 @@ h3 {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
+}
+
+.site-footer__social-name {
+  text-decoration: underline;
 }
 
 .site-footer__social-icon {
@@ -499,6 +504,10 @@ h3 {
   display: grid;
   justify-items: start;
   gap: clamp(1.1rem, 1.7vw, 1.35rem);
+}
+
+.home-hero .eyebrow {
+  color: var(--reed);
 }
 
 .home-hero h1 {
@@ -834,7 +843,7 @@ h3 {
 
 .page-hero {
   border-bottom: 1px solid var(--line);
-  padding-block: clamp(3.5rem, 6vw, 5.5rem) clamp(3rem, 4.5vw, 4rem);
+  padding-block: clamp(2.25rem, 4vw, 3.5rem);
 }
 
 .page-hero__grid {
@@ -861,7 +870,7 @@ h3 {
 .page-hero__content {
   display: grid;
   justify-items: start;
-  gap: 1.5rem;
+  gap: clamp(1.1rem, 1.7vw, 1.35rem);
 }
 
 .page-hero h1 {
@@ -941,7 +950,7 @@ h3 {
 }
 
 .service-list-section {
-  padding-bottom: clamp(1.5rem, 2.5vw, 2.5rem);
+  padding-block: clamp(2.25rem, 4vw, 3.5rem);
 }
 
 .service-list > .reveal {
@@ -1166,11 +1175,15 @@ h3 {
 .contact-tile {
   position: relative;
   display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  column-gap: 1rem;
   border-top: 1px solid var(--line);
-  padding: 0.9rem 1.8rem 0.9rem 0;
+  padding: 0.9rem 0;
 }
 
 .contact-tile > span {
+  grid-column: 1 / -1;
   color: var(--reed);
   font-size: 0.7rem;
   font-weight: 700;
@@ -1179,11 +1192,7 @@ h3 {
 }
 
 .contact-tile > i {
-  position: absolute;
-  top: 50%;
-  right: 0;
   font-style: normal;
-  transform: translateY(-50%);
 }
 
 .contact-tile:hover strong {
@@ -1599,7 +1608,8 @@ h3 {
     gap: 1.3rem;
   }
 
-  .home-hero__inner {
+  .home-hero__inner,
+  .page-hero__content {
     gap: 1rem;
   }
 
@@ -1663,6 +1673,59 @@ h3 {
   .reveal {
     opacity: 1;
     transform: none;
+  }
+}
+
+/*
+ * Mobile footer compaction.
+ * All mobile footer tweaks are grouped in this single block so they can be
+ * reverted by simply deleting it.
+ */
+@media (max-width: 560px) {
+  .site-footer {
+    padding-top: 1.5rem;
+  }
+
+  .site-footer__top {
+    gap: 1.25rem;
+    padding-bottom: 1.25rem;
+  }
+
+  .site-footer__brand p {
+    margin-top: 0.75rem;
+    font-size: 0.95rem;
+  }
+
+  .site-footer__label {
+    margin-bottom: 0.6rem;
+  }
+
+  .site-footer__label--social {
+    margin-top: 0.8rem;
+  }
+
+  .site-footer__nav,
+  .site-footer__contact {
+    gap: 0.4rem;
+  }
+
+  .site-footer__nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.2rem;
+  }
+
+  .site-footer__nav .site-footer__label {
+    flex-basis: 100%;
+  }
+
+  .site-footer__contact p:not(.site-footer__label) {
+    margin-top: 0.3rem;
+  }
+
+  .site-footer__bottom {
+    gap: 0.5rem;
+    padding-block: 0.9rem;
   }
 }
 

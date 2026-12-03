@@ -32,7 +32,7 @@ export default function Home() {
           <p className="home-hero__goal">{t('home.hero.goal')}</p>
           <div className="button-row">
             <Link className="button button--primary" to="/termine">
-              {t('common.termin')} <span aria-hidden="true">↗</span>
+              {t('common.termin')}
             </Link>
           </div>
           <ul className="home-hero__facts">
@@ -74,7 +74,7 @@ export default function Home() {
             <p>{t('home.cta.text')}</p>
             <div className="button-row">
               <Link className="button button--primary" to="/termine">
-                {t('common.termin')} <span aria-hidden="true">↗</span>
+                {t('common.termin')}
               </Link>
               <a className="text-link" href={site.contact.phoneHref}>
                 {site.contact.phoneDisplay} <span aria-hidden="true">→</span>
