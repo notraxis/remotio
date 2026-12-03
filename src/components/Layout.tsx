@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { site } from '../data/site'
 import { t } from '../i18n'
+import { StructuredData } from './StructuredData'
 
 function Brand() {
   return (
@@ -194,6 +195,7 @@ function ScrollToTop() {
 export function Layout() {
   return (
     <>
+      <StructuredData />
       <a className="skip-link" href="#main-content">
         {t('a11y.skipLink')}
       </a>
