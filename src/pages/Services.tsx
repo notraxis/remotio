@@ -55,7 +55,7 @@ export default function Services() {
             <p>{t('services.cta.text')}</p>
             <div className="button-row">
               <Link className="button button--primary" to="/termine">
-                {t('common.termin')} <span aria-hidden="true">↗</span>
+                {t('common.termin')}
               </Link>
               <a className="text-link" href={site.contact.phoneHref}>
                 {site.contact.phoneDisplay} <span aria-hidden="true">→</span>

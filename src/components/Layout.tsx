@@ -79,7 +79,6 @@ function Header() {
             onClick={closeMenu}
           >
             {t('common.termin')}
-            <span aria-hidden="true">↗</span>
           </Link>
           <p className="main-navigation__meta">{t('a11y.navMeta')}</p>
         </nav>
@@ -161,7 +160,9 @@ function Footer() {
               />
               <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" />
             </svg>
-            {site.social.instagram.handle}{' '}
+            <span className="site-footer__social-name">
+              {site.social.instagram.handle}
+            </span>{' '}
             <span aria-hidden="true">↗</span>
           </a>
         </div>
