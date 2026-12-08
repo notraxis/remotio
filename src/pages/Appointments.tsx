@@ -33,7 +33,7 @@ export default function Appointments() {
                 className="button button--primary"
                 href={site.bookingUrl}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
               >
                 {t('appointments.booking.action')}
                 <span aria-hidden="true">↗</span>
