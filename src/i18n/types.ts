@@ -22,10 +22,18 @@ type LegalPart = string | { readonly placeholder: string }
 /** Ein Absatz aus Textbausteinen, z. B. mit hervorgehobenem Platzhalter. */
 type LegalParagraph = readonly LegalPart[]
 
+/** Aufzählung innerhalb eines Rechtsabschnitts. */
+type LegalList = {
+  readonly list: readonly string[]
+}
+
+/** Inhaltselement eines Rechtsabschnitts: Absatz oder Aufzählung. */
+type LegalBlock = LegalParagraph | LegalList
+
 /** Abschnitt der Rechtstexte. */
 type LegalSection = {
   readonly heading: string
-  readonly body: readonly LegalParagraph[]
+  readonly body: readonly LegalBlock[]
 }
 
 /** Beschriftung/Wert-Paar, z. B. der Anbieterkennzeichnung. */
@@ -42,6 +50,8 @@ export type {
   CopyValue,
   LegalPart,
   LegalParagraph,
+  LegalList,
+  LegalBlock,
   LegalSection,
   DetailRow,
   RichTextPart,

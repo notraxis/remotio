@@ -6,6 +6,8 @@ export type {
   CopyValue,
   LegalPart,
   LegalParagraph,
+  LegalList,
+  LegalBlock,
   LegalSection,
   DetailRow,
   RichTextPart,

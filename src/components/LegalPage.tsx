@@ -1,6 +1,6 @@
 import { Fragment } from 'react'
 import { t } from '../i18n'
-import type { DetailRow, LegalPart, LegalSection } from '../i18n'
+import type { DetailRow, LegalBlock, LegalPart, LegalSection } from '../i18n'
 import { PageMeta } from './PageMeta'
 
 type LegalSidebar = {
@@ -35,6 +35,19 @@ function Paragraph({ parts }: { parts: readonly LegalPart[] }) {
       )}
     </p>
   )
+}
+
+function Block({ block }: { block: LegalBlock }) {
+  if ('list' in block) {
+    return (
+      <ul className="legal-list">
+        {block.list.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ul>
+    )
+  }
+  return <Paragraph parts={block} />
 }
 
 export function LegalPage({
@@ -89,8 +102,8 @@ export function LegalPage({
           {sections.map((section) => (
             <section key={section.heading}>
               <h2>{section.heading}</h2>
-              {section.body.map((paragraph, index) => (
-                <Paragraph key={index} parts={paragraph} />
+              {section.body.map((block, index) => (
+                <Block key={index} block={block} />
               ))}
             </section>
           ))}

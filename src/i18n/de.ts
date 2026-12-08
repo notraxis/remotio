@@ -321,9 +321,9 @@ export const de = {
     heroLabel: 'Rechtliches',
     standLabel: 'Stand:',
     sidebar: {
-      label: 'Wichtiger Hinweis',
-      title: 'Diese Seite ist eine Inhaltsvorlage.',
-      text: 'Verantwortliche Angaben, Rechtstexte und Kontaktdaten müssen vor der Veröffentlichung ergänzt und geprüft werden.',
+      label: 'Verantwortlicher',
+      title: 're:motio – Physiotherapie',
+      text: `Jörg Kraus · ${site.contact.street} · ${site.contact.postalCode} ${site.contact.city}`,
     },
     imprint: {
       meta: {
@@ -331,7 +331,7 @@ export const de = {
         description:
           'Anbieterkennzeichnung und rechtliche Hinweise für die Website der Physiotherapiepraxis re:motio.',
       },
-      updated: 'Oktober 2026',
+      updated: 'Dezember 2026',
       sidebar: {
         label: 'Anbieterkennzeichnung',
         title: 're:motio – Physiotherapie',
@@ -341,13 +341,14 @@ export const de = {
         heading: 'Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)',
         rows: [
           ['Praxisanschrift / Diensteanbieter', 're:motio – Physiotherapie'],
-          ['Inhaber', 'Jörg Kraus'],
+          ['Inhaber', 'Jörg Kraus (Einzelunternehmer)'],
           [
             'Anschrift',
             `${site.contact.street}, ${site.contact.postalCode} ${site.contact.city}, Deutschland`,
           ],
-          ['Telefon', site.contact.phoneDisplay],
+          ['Telefon', '09631 7259432'],
           ['E-Mail', site.contact.email],
+          ['Website', 'www.remotio-physio.de'],
         ],
       },
       sections: [
@@ -355,7 +356,7 @@ export const de = {
           heading: 'Gesetzliche Berufsbezeichnung',
           body: [
             ['Physiotherapeut (verliehen in der Bundesrepublik Deutschland)'],
-            ['Erlaubnis erteilt am 06.12.2011'],
+            ['Erlaubnis erteilt am: 06.12.2011'],
             ['Erlaubniserteilende Behörde: Kommunaler Sozialverband Sachsen, Leipzig'],
           ],
         },
@@ -365,12 +366,6 @@ export const de = {
             ['Landratsamt Tirschenreuth – Staatliches Gesundheitsamt'],
             ['St.-Peter-Straße 33'],
             ['95643 Tirschenreuth'],
-            [
-              {
-                placeholder:
-                  'Behördenanschrift vor Veröffentlichung nochmals prüfen.',
-              },
-            ],
           ],
         },
         {
@@ -389,21 +384,21 @@ export const de = {
         {
           heading: 'Angaben zur Berufshaftpflichtversicherung',
           body: [
-            [{ placeholder: 'Versicherungsunternehmen: [Name ergänzen]' }],
-            [{ placeholder: 'Anschrift des Versicherers: [Anschrift ergänzen]' }],
-            [
-              {
-                placeholder:
-                  'Räumlicher Geltungsbereich: [laut Versicherungsvertrag ergänzen]',
-              },
-            ],
+            ['AXA Versicherung AG'],
+            ['Colonia-Allee 10–20'],
+            ['51067 Köln, Deutschland'],
+            ['Räumlicher Geltungsbereich: Deutschland'],
           ],
         },
         {
           heading: 'Umsatzsteuer',
           body: [
             [
-              'Eine Umsatzsteuer-Identifikationsnummer ist nicht vorhanden. Medizinisch indizierte physiotherapeutische Heilbehandlungen können nach § 4 Nr. 14 Buchst. a UStG umsatzsteuerfrei sein. Für andere Leistungen kann eine andere steuerliche Behandlung gelten.',
+              'Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: DE466992402',
+            ],
+            ['Wirtschafts-Identifikationsnummer: DE466992402-00001'],
+            [
+              'Medizinisch indizierte physiotherapeutische Heilbehandlungen können nach § 4 Nr. 14 Buchst. a UStG umsatzsteuerfrei sein. Für andere Leistungen kann eine andere steuerliche Behandlung gelten.',
             ],
           ],
         },
@@ -431,26 +426,6 @@ export const de = {
             ],
           ],
         },
-        {
-          heading:
-            'Verantwortlich für journalistisch-redaktionelle Inhalte (soweit vorhanden)',
-          body: [
-            ['Jörg Kraus'],
-            [site.contact.street],
-            [`${site.contact.postalCode} ${site.contact.city}`],
-          ],
-        },
-        {
-          heading: 'Hinweis vor Veröffentlichung',
-          body: [
-            [
-              {
-                placeholder:
-                  'Versicherer und Geltungsbereich vervollständigen; Aufsichtsbehörde und individuelle Pflichtangaben prüfen. Eine Berufsverbandsmitgliedschaft oder Heilpraktikererlaubnis wurde nicht unterstellt.',
-              },
-            ],
-          ],
-        },
       ],
     },
     privacy: {
@@ -459,71 +434,82 @@ export const de = {
         description:
           'Informationen zur Verarbeitung personenbezogener Daten beim Besuch der Website und bei der Kontaktaufnahme mit re:motio.',
       },
-      updated: 'Oktober 2026',
+      updated: 'Dezember 2026',
       sections: [
         {
           heading: '1. Allgemeine Hinweise',
           body: [
             [
-              'Diese Datenschutzerklärung informiert über die Verarbeitung personenbezogener Daten beim Besuch unserer Website. Personenbezogene Daten sind Informationen, die sich auf eine identifizierte oder identifizierbare Person beziehen. Die Erklärung ist auf die Website bezogen; für die Verarbeitung von Patientendaten in der Praxis können ergänzende Datenschutzhinweise erforderlich sein.',
+              'Wir nehmen den Schutz Ihrer personenbezogenen Daten sehr ernst. Wir behandeln Ihre personenbezogenen Daten vertraulich und entsprechend den geltenden gesetzlichen Datenschutzvorschriften, insbesondere der Datenschutz-Grundverordnung (DSGVO), dem Bundesdatenschutzgesetz (BDSG) und dem Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG).',
+            ],
+            [
+              'Diese Datenschutzerklärung informiert Sie über die Verarbeitung personenbezogener Daten beim Besuch unserer Website und bei der Nutzung unserer Online-Angebote.',
+            ],
+            [
+              'Für die Verarbeitung von Patientendaten im Rahmen physiotherapeutischer Behandlungen gelten ergänzende Datenschutzhinweise.',
             ],
           ],
         },
         {
           heading: '2. Verantwortlicher',
           body: [
-            ['Diensteanbieter: re:motio – Physiotherapie'],
+            [
+              'Verantwortlich für die Verarbeitung personenbezogener Daten im Sinne der DSGVO ist:',
+            ],
+            ['re:motio – Physiotherapie'],
             ['Inhaber: Jörg Kraus'],
             [
-              `Anschrift: ${site.contact.street}, ${site.contact.postalCode} ${site.contact.city}, Deutschland`,
+              `${site.contact.street}, ${site.contact.postalCode} ${site.contact.city}, Deutschland`,
             ],
-            [`Telefon: ${site.contact.phoneDisplay}`],
+            ['Telefon: 09631 7259432'],
             [`E-Mail: ${site.contact.email}`],
+            ['Website: www.remotio-physio.de'],
             [
-              'Für Datenschutzanfragen und die Ausübung Ihrer Rechte verwenden Sie bitte die vorstehenden Kontaktdaten.',
+              'Bei Fragen zum Datenschutz oder zur Ausübung Ihrer Rechte können Sie sich an die genannten Kontaktdaten wenden.',
             ],
           ],
         },
         {
           heading: '3. Hosting',
           body: [
+            ['Unsere Website wird bei folgendem Anbieter gehostet:'],
             [
-              'Unsere Website wird nach derzeitiger Planung bei DomainFactory GmbH, c/o WeWork, Neuturmstraße 5, 80331 München, betrieben. Hierbei werden technisch notwendige Zugriffsdaten verarbeitet. Zweck ist die sichere, zuverlässige Bereitstellung der Website; Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Soweit DomainFactory als Auftragsverarbeiter tätig wird, ist eine Vereinbarung nach Art. 28 DSGVO erforderlich.',
+              'DomainFactory GmbH, c/o WeWork, Neuturmstraße 5, 80331 München, Deutschland',
+            ],
+            [
+              'Im Rahmen des Hostings werden technisch erforderliche personenbezogene Daten verarbeitet, um eine sichere, zuverlässige und funktionsfähige Bereitstellung unserer Website zu gewährleisten.',
+            ],
+            [
+              'Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse besteht im sicheren und störungsfreien Betrieb unserer Website.',
             ],
             ['Weitere Informationen: https://www.df.eu/de/datenschutz/'],
-            [
-              {
-                placeholder:
-                  'Anbieterangaben und Vertragsstatus sind vor Veröffentlichung zu prüfen.',
-              },
-            ],
           ],
         },
         {
           heading: '4. Server-Logfiles',
           body: [
             [
-              'Beim Zugriff können IP-Adresse, Datum und Uhrzeit, Browsertyp und -version, Betriebssystem, aufgerufene Seiten und Dateien, Referrer-URL (sofern übermittelt), Zugriffsstatus sowie übertragene Datenmenge protokolliert werden. Der Hostname ist nur aufzunehmen, falls er tatsächlich erfasst wird. Zwecke: Betrieb, Fehleranalyse und IT-Sicherheit. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO.',
+              'Beim Besuch unserer Website können durch den Hostinganbieter insbesondere folgende Informationen automatisch erfasst werden: IP-Adresse, Datum und Uhrzeit des Zugriffs, Browsertyp und Browserversion, verwendetes Betriebssystem, aufgerufene Seiten und Dateien, Referrer-URL, übertragene Datenmenge und Zugriffsstatus.',
             ],
             [
-              {
-                placeholder:
-                  'Tatsächlich erfasste Felder und Löschfristen sind noch anhand der Hosting-Einstellungen zu ergänzen.',
-              },
+              'Die Verarbeitung dient der technischen Bereitstellung, der Fehleranalyse sowie der Gewährleistung der Sicherheit unserer Website. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO.',
+            ],
+            [
+              'Die Daten werden gelöscht, sobald sie für die genannten Zwecke nicht mehr erforderlich sind und keine rechtmäßigen Gründe für eine weitere Speicherung bestehen.',
             ],
           ],
         },
         {
-          heading: '5. Verschlüsselte Übertragung',
+          heading: '5. SSL- beziehungsweise TLS-Verschlüsselung',
           body: [
             [
-              'Die Website soll über HTTPS mit TLS-Verschlüsselung bereitgestellt werden.',
+              'Zum Schutz vertraulicher Inhalte und personenbezogener Daten setzen wir bei der Übertragung über unsere Website eine SSL- beziehungsweise TLS-Verschlüsselung ein.',
             ],
             [
-              {
-                placeholder:
-                  'Die korrekte Einrichtung muss vor Veröffentlichung technisch überprüft werden.',
-              },
+              'Eine verschlüsselte Verbindung erkennen Sie insbesondere daran, dass die Adresszeile Ihres Browsers mit „https://“ beginnt.',
+            ],
+            [
+              'Trotz geeigneter technischer und organisatorischer Sicherheitsmaßnahmen kann eine vollständige Sicherheit bei der Datenübertragung über das Internet nicht garantiert werden.',
             ],
           ],
         },
@@ -531,155 +517,184 @@ export const de = {
           heading: '6. Kontaktaufnahme',
           body: [
             [
-              'Bei einer Kontaktaufnahme per Telefon oder E-Mail verarbeiten wir die übermittelten Kontaktdaten und den Inhalt Ihrer Anfrage zur Bearbeitung und gegebenenfalls zur Vorbereitung eines Behandlungsvertrags. Rechtsgrundlagen sind je nach Anfrage Art. 6 Abs. 1 lit. b oder f DSGVO. Für Gesundheitsdaten ist zusätzlich eine Ausnahme nach Art. 9 Abs. 2 DSGVO erforderlich, insbesondere lit. h, soweit deren Voraussetzungen erfüllt sind. Daten werden nach Wegfall des Zwecks gelöscht, soweit keine Aufbewahrungspflichten bestehen. Bitte senden Sie sensible Gesundheitsdaten möglichst nicht unverschlüsselt per E-Mail.',
+              'Wenn Sie uns telefonisch oder per E-Mail kontaktieren, verarbeiten wir die von Ihnen übermittelten personenbezogenen Daten. Hierzu können insbesondere Vor- und Nachname, Telefonnummer, E-Mail-Adresse, Inhalt Ihrer Anfrage und gegebenenfalls freiwillig mitgeteilte Gesundheitsdaten gehören.',
+            ],
+            [
+              'Die Verarbeitung erfolgt zur Bearbeitung Ihrer Anfrage, zur Kontaktaufnahme, zur Terminvereinbarung oder zur Vorbereitung und Durchführung eines Behandlungsvertrags. Rechtsgrundlagen sind Art. 6 Abs. 1 lit. b und lit. f DSGVO.',
+            ],
+            [
+              'Soweit Gesundheitsdaten verarbeitet werden, erfolgt dies insbesondere auf Grundlage von Art. 9 Abs. 2 lit. h in Verbindung mit Art. 9 Abs. 3 DSGVO, sofern die gesetzlichen Voraussetzungen erfüllt sind.',
+            ],
+            [
+              'Wir bitten Sie, sensible Gesundheitsinformationen möglichst nicht unverschlüsselt per E-Mail zu übermitteln. Auf unserer Website wird kein Kontaktformular angeboten.',
             ],
           ],
         },
         {
-          heading: '7. Online-Terminbuchung',
+          heading: '7. Online-Terminbuchung über Thevea und opta data',
           body: [
             [
-              'Die Online-Terminbuchung erfolgt über einen externen Anbieter unter der Adresse remotiotermine.odweb.page. Beim Anklicken des Buchungslinks verlassen Sie unsere Website; auf der Zielseite gelten die dortigen Datenschutzinformationen. Für die Verarbeitung von Termin- und gegebenenfalls Gesundheitsdaten im Rahmen der Behandlung kommen Art. 6 Abs. 1 lit. b und Art. 9 Abs. 2 lit. h DSGVO in Betracht, soweit die Voraussetzungen vorliegen.',
+              'Wir bieten Ihnen die Möglichkeit, über einen externen Online-Terminbuchungsdienst Termine in unserer Physiotherapiepraxis anzufragen beziehungsweise zu vereinbaren.',
             ],
             [
-              {
-                placeholder:
-                  'Betreiber des Buchungsportals, Datenempfänger, Vertragsgestaltung, Speicherdauer und technische Einbindung sind vor Veröffentlichung zu prüfen und zu ergänzen.',
-              },
+              'Die Online-Terminbuchung erfolgt in Verbindung mit unserer Praxissoftware Thevea und dem Angebot opta data Performance.',
+            ],
+            [
+              'Anbieter des Online-Buchungstools: opta data digital communication GmbH, Berthold-Beitz-Boulevard 514, 45141 Essen, Deutschland',
+            ],
+            [
+              'Beim Anklicken des entsprechenden Links verlassen Sie unsere Website und werden auf eine externe Buchungsseite weitergeleitet. Auf dieser Seite gelten ergänzend die Datenschutzinformationen des jeweiligen Anbieters.',
+            ],
+            [
+              'Im Rahmen der Online-Terminbuchung können insbesondere folgende personenbezogene Daten verarbeitet werden: Vor- und Nachname, Kontaktdaten, gewünschter Behandlungstermin, gewünschte Behandlungsleistung, gegebenenfalls weitere termin- oder behandlungsbezogene Angaben sowie Gesundheitsdaten.',
+            ],
+            [
+              'Die Verarbeitung dient der Terminvereinbarung, Terminverwaltung sowie der Vorbereitung und Durchführung physiotherapeutischer Behandlungen. Rechtsgrundlage ist insbesondere Art. 6 Abs. 1 lit. b DSGVO. Soweit Gesundheitsdaten verarbeitet werden, erfolgt dies zusätzlich auf Grundlage von Art. 9 Abs. 2 lit. h in Verbindung mit Art. 9 Abs. 3 DSGVO, sofern die gesetzlichen Voraussetzungen erfüllt sind.',
+            ],
+            [
+              'Soweit externe Dienstleister personenbezogene Daten in unserem Auftrag verarbeiten, gelten die Anforderungen an die Auftragsverarbeitung gemäß Art. 28 DSGVO.',
+            ],
+            [
+              'Die Daten werden gelöscht, sobald sie für den jeweiligen Verarbeitungszweck nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.',
+            ],
+            [
+              'Die Nutzung der Online-Terminbuchung ist freiwillig. Alternativ können Sie Termine telefonisch mit unserer Praxis vereinbaren.',
             ],
           ],
         },
         {
-          heading: '8. Cookies und ähnliche Technologien',
+          heading: '8. Instagram und externe Links',
           body: [
             [
-              'Technisch notwendige Technologien können für den Betrieb der Website eingesetzt werden. Soweit ein Zugriff auf Informationen im Endgerät unbedingt erforderlich ist, kann § 25 Abs. 2 TDDDG einschlägig sein. Für nicht notwendige Cookies oder Analyse- und Marketingtechnologien ist grundsätzlich vorab eine Einwilligung erforderlich (§ 25 Abs. 1 TDDDG und, soweit personenbezogene Daten verarbeitet werden, Art. 6 Abs. 1 lit. a DSGVO). Einwilligungen müssen widerrufbar sein.',
+              'Unsere Website enthält einen externen Link zu unserem Instagram-Profil: https://www.instagram.com/remotiophysiotherapie/',
             ],
             [
-              {
-                placeholder:
-                  'Konkrete Dienste, Zwecke, Laufzeiten und Widerrufsweg werden nach Festlegung der Website-Technik ergänzt.',
-              },
+              'Instagram wird angeboten durch: Meta Platforms Ireland Limited, Merrion Road, Dublin 4, D04 X2K5, Irland',
+            ],
+            [
+              'Instagram-Inhalte werden nicht unmittelbar auf unserer Website eingebettet. Durch die bloße Bereitstellung des Links wird keine direkte Verbindung zu Instagram hergestellt.',
+            ],
+            [
+              'Erst beim Anklicken des Links und dem Aufruf der externen Website können personenbezogene Daten durch Instagram beziehungsweise Meta verarbeitet werden. Weitere Informationen: https://privacycenter.instagram.com/policy/',
+            ],
+            [
+              'Unsere Website kann darüber hinaus weitere externe Links enthalten. Für die Datenverarbeitung auf den verlinkten Websites sind die jeweiligen Anbieter verantwortlich.',
             ],
           ],
         },
         {
-          heading: '9. Externe Links und weitere Dienste',
+          heading: '9. Empfänger und Weitergabe personenbezogener Daten',
           body: [
             [
-              'Unsere Website kann auf externe Seiten verlinken. Nach dem Aufruf der Zielseite gelten deren Datenschutzinformationen. Derzeit sind kein Kontaktformular und keine eingebettete Google-Maps-Karte vorgesehen.',
+              'Eine Weitergabe personenbezogener Daten erfolgt ausschließlich auf Grundlage einer gesetzlichen Erlaubnis, zur Erfüllung vertraglicher Verpflichtungen, aufgrund einer wirksamen Einwilligung oder zur Wahrung berechtigter Interessen unter Berücksichtigung der gesetzlichen Voraussetzungen.',
             ],
             [
-              {
-                placeholder:
-                  'Ob externe Schriftarten, Videos, Social-Media-Einbindungen oder sonstige Drittanbieterdienste eingesetzt werden, muss vor Veröffentlichung geprüft werden; bei Einsatz sind entsprechende Angaben zu ergänzen.',
-              },
+              'Empfänger personenbezogener Daten können insbesondere Hosting- und IT-Dienstleister, Anbieter der Online-Terminbuchung, Anbieter der Praxissoftware und technische Dienstleister sein.',
+            ],
+            [
+              'Soweit Dienstleister personenbezogene Daten in unserem Auftrag verarbeiten, sind die Anforderungen gemäß Art. 28 DSGVO einzuhalten.',
             ],
           ],
         },
         {
-          heading: '10. Empfänger und Weitergabe',
+          heading: '10. Datenübermittlung in Drittländer',
           body: [
             [
-              'Personenbezogene Daten werden nur auf geeigneter Rechtsgrundlage weitergegeben, etwa an technische Dienstleister, soweit dies für Websitebetrieb oder Anfragen erforderlich ist. Für Auftragsverarbeitung werden erforderliche Verträge nach Art. 28 DSGVO geschlossen.',
+              'Bei der Nutzung externer Dienste kann eine Verarbeitung personenbezogener Daten außerhalb der Europäischen Union beziehungsweise des Europäischen Wirtschaftsraums erfolgen.',
             ],
             [
-              {
-                placeholder:
-                  'Konkrete Empfänger beziehungsweise Empfängerkategorien sind nach der technischen Einrichtung zu überprüfen.',
-              },
+              'Soweit eine solche Übermittlung im Rahmen unserer eigenen Datenverarbeitung stattfindet, erfolgt sie ausschließlich unter Beachtung der gesetzlichen Voraussetzungen gemäß Art. 44 ff. DSGVO, insbesondere auf Grundlage eines Angemessenheitsbeschlusses oder geeigneter Garantien.',
+            ],
+            [
+              'Beim Aufruf externer Websites gelten ergänzend die Datenschutzinformationen der jeweiligen Anbieter.',
             ],
           ],
         },
         {
-          heading: '11. Übermittlungen in Drittländer',
+          heading: '11. Speicherdauer',
           body: [
             [
-              'Ob Daten außerhalb der EU beziehungsweise des EWR verarbeitet werden, hängt von den tatsächlich eingesetzten Dienstleistern ab. Falls dies geschieht, werden die betroffenen Dienste, die einschlägige Rechtsgrundlage und die vorgesehenen Garantien beziehungsweise Angemessenheitsbeschlüsse hier ergänzt.',
-            ],
-            ['Derzeit ist eine abschließende Aussage nicht möglich.'],
-          ],
-        },
-        {
-          heading: '12. Speicherdauer',
-          body: [
-            [
-              'Wir speichern personenbezogene Daten nur so lange, wie dies für den jeweiligen Zweck erforderlich ist, sofern keine gesetzlichen Aufbewahrungspflichten oder andere rechtmäßige Gründe eine längere Speicherung verlangen.',
+              'Wir speichern personenbezogene Daten grundsätzlich nur so lange, wie dies zur Erfüllung des jeweiligen Verarbeitungszwecks erforderlich ist.',
             ],
             [
-              {
-                placeholder:
-                  'Konkrete Löschfristen beziehungsweise Kriterien für deren Festlegung sind je Verarbeitungsvorgang zu ergänzen, soweit bekannt.',
-              },
+              'Eine längere Speicherung kann erfolgen, wenn gesetzliche Aufbewahrungspflichten bestehen oder die Speicherung zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen erforderlich ist.',
+            ],
+            [
+              'Nach Wegfall des Verarbeitungszwecks und Ablauf gegebenenfalls bestehender Aufbewahrungsfristen werden die personenbezogenen Daten gelöscht.',
             ],
           ],
         },
         {
-          heading: '13. Rechte betroffener Personen',
+          heading: '12. Rechte betroffener Personen',
           body: [
+            ['Sie haben im Rahmen der gesetzlichen Voraussetzungen folgende Rechte:'],
+            {
+              list: [
+                'Recht auf Auskunft gemäß Art. 15 DSGVO',
+                'Recht auf Berichtigung gemäß Art. 16 DSGVO',
+                'Recht auf Löschung gemäß Art. 17 DSGVO',
+                'Recht auf Einschränkung der Verarbeitung gemäß Art. 18 DSGVO',
+                'Recht auf Datenübertragbarkeit gemäß Art. 20 DSGVO',
+                'Recht auf Widerspruch gemäß Art. 21 DSGVO',
+                'Recht auf Widerruf einer erteilten Einwilligung gemäß Art. 7 Abs. 3 DSGVO',
+                'Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde gemäß Art. 77 DSGVO',
+              ],
+            },
             [
-              'Sie haben nach den gesetzlichen Voraussetzungen Rechte auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21 DSGVO). Eine erteilte Einwilligung können Sie nach Art. 7 Abs. 3 DSGVO jederzeit mit Wirkung für die Zukunft widerrufen. Zur Ausübung dieser Rechte wenden Sie sich an die Kontaktdaten unter Ziffer 2. Ihnen steht außerdem ein Beschwerderecht nach Art. 77 DSGVO zu.',
+              'Sofern wir personenbezogene Daten auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO verarbeiten, haben Sie das Recht, aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit Widerspruch gegen diese Verarbeitung einzulegen.',
+            ],
+            [
+              'Eine erteilte Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung bleibt unberührt.',
+            ],
+            [
+              'Zur Ausübung Ihrer Rechte können Sie sich an die unter Abschnitt 2 genannten Kontaktdaten wenden.',
             ],
           ],
         },
         {
-          heading: '14. Pflicht zur Bereitstellung von Daten',
+          heading: '13. Pflicht zur Bereitstellung von Daten',
           body: [
             [
-              'Für den bloßen Besuch der Website besteht grundsätzlich keine gesetzliche Pflicht, uns freiwillig zusätzliche personenbezogene Daten bereitzustellen. Technisch erforderliche Verbindungsdaten fallen beim Websiteaufruf jedoch automatisch an; ohne sie ist die Bereitstellung der Website nicht möglich. Bei Termin- oder Behandlungsanfragen können bestimmte Angaben zur Bearbeitung und Durchführung erforderlich sein.',
+              'Die Bereitstellung personenbezogener Daten ist weder gesetzlich noch vertraglich vorgeschrieben. Sie sind nicht verpflichtet, uns personenbezogene Daten bereitzustellen.',
             ],
             [
-              {
-                placeholder:
-                  'Die genauen Pflichtfelder der externen Terminbuchung sind noch zu prüfen.',
-              },
+              'Ohne die für eine Terminvereinbarung oder Kontaktaufnahme erforderlichen Angaben können wir Ihren Terminwunsch oder Ihre Anfrage jedoch gegebenenfalls nicht bearbeiten.',
+            ],
+            [
+              'Die Nutzung der Online-Terminbuchung erfolgt freiwillig. Alternativ können Sie Termine telefonisch vereinbaren.',
             ],
           ],
         },
         {
-          heading: '15. Automatisierte Entscheidungen',
+          heading: '14. Automatisierte Entscheidungsfindung einschließlich Profiling',
           body: [
             [
-              'Nach derzeitiger Planung erfolgen im Rahmen des Websitebesuchs keine ausschließlich automatisierten Entscheidungen einschließlich Profiling mit rechtlicher oder ähnlich erheblicher Wirkung im Sinne von Art. 22 DSGVO.',
-            ],
-            [
-              {
-                placeholder:
-                  'Diese Angabe ist vor Veröffentlichung anhand der tatsächlich eingesetzten Dienste zu bestätigen.',
-              },
+              'Eine ausschließlich automatisierte Entscheidungsfindung einschließlich Profiling im Sinne von Art. 22 DSGVO findet nicht statt.',
             ],
           ],
         },
         {
-          heading: '16. Beschwerderecht bei der Aufsichtsbehörde',
+          heading: '15. Beschwerderecht bei einer Datenschutzaufsichtsbehörde',
           body: [
             [
-              'Sie können sich gemäß Art. 77 DSGVO bei einer Datenschutzaufsichtsbehörde beschweren. Für die privat betriebene Praxis ist insbesondere das Bayerische Landesamt für Datenschutzaufsicht (BayLDA), Promenade 18, 91522 Ansbach, zuständig. Website: https://www.lda.bayern.de.',
+              'Sie haben das Recht, sich bei einer Datenschutzaufsichtsbehörde über die Verarbeitung Ihrer personenbezogenen Daten zu beschweren (Art. 77 DSGVO).',
+            ],
+            [
+              'Für uns zuständig ist: Bayerisches Landesamt für Datenschutzaufsicht (BayLDA), Promenade 18, 91522 Ansbach, https://www.lda.bayern.de/',
+            ],
+            [
+              'Sie können sich auch an jede andere Datenschutzaufsichtsbehörde wenden, insbesondere an die Behörde Ihres gewöhnlichen Aufenthaltsorts oder Arbeitsplatzes.',
             ],
           ],
         },
         {
-          heading: '17. Aktualisierung',
+          heading: '16. Aktualisierung dieser Datenschutzerklärung',
           body: [
             [
-              'Diese Datenschutzerklärung wird angepasst, wenn sich rechtliche Anforderungen oder die tatsächlichen Datenverarbeitungen unserer Website ändern.',
-            ],
-          ],
-        },
-        {
-          heading: 'Vor Veröffentlichung noch zu klären',
-          body: [
-            [
-              {
-                placeholder:
-                  'DomainFactory-Vertrags- und Logdaten einschließlich Speicherfristen; Betreiber und Datenflüsse der externen Terminbuchung (remotiotermine.odweb.page); Cookie-/Tracking-Konfiguration und Widerruf; externe Schriftarten, Videos und sonstige Dienste; etwaige Drittlandübermittlungen; technische HTTPS-Einrichtung; Richtigkeit der Aussagen zu automatisierten Entscheidungen.',
-              },
+              'Wir behalten uns vor, diese Datenschutzerklärung anzupassen, wenn sich die tatsächlichen Datenverarbeitungen oder die rechtlichen Rahmenbedingungen ändern.',
             ],
             [
-              {
-                placeholder:
-                  'Dieser Entwurf ist noch nicht veröffentlichungsfertig.',
-              },
+              'Es gilt jeweils die auf unserer Website veröffentlichte aktuelle Fassung.',
             ],
           ],
         },

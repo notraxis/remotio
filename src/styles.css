@@ -1287,6 +1287,14 @@ h3 {
   margin-top: 1rem;
 }
 
+.legal-list {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 1rem;
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+
 .legal-details {
   display: grid;
 }
