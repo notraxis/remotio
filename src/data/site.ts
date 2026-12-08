@@ -45,7 +45,7 @@ export const site = {
     { days: 'Freitag', time: '08:00 – 14:00' },
     { days: 'Samstag & Sonntag', time: 'geschlossen' },
   ],
-  bookingUrl: '',
+  bookingUrl: 'https://remotiotermine.odweb.page',
   social: {
     instagram: {
       url: 'https://instagram.com/remotiophysiotherapie',

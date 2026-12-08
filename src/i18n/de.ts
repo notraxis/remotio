@@ -244,13 +244,12 @@ export const de = {
         'Wählen Sie online einen Termin oder rufen Sie uns an – wir finden gemeinsam den passenden Zeitpunkt.',
     },
     booking: {
-      status: 'Vorbereitung',
-      title: 'Online-Buchung folgt in Kürze.',
-      text: 'Sobald die Buchungssoftware verbunden ist, wählen Sie hier Ihre Wunschtermine direkt aus und bestätigen sie.',
+      title: 'Buchen Sie Ihren Termin online.',
+      text: 'Wählen Sie direkt einen freien Termin aus und bestätigen Sie Ihre Buchung – bequem und rund um die Uhr.',
       action: 'Verfügbare Termine ansehen',
-      disabled: 'Buchung wird vorbereitet',
+      disabled: 'Buchung derzeit nicht verfügbar',
       privacy:
-        'Für die externe Buchungssoftware gelten deren eigene Datenschutzbestimmungen.',
+        'Sie werden zur externen Terminbuchung weitergeleitet. Dort gelten die eigenen Datenschutzbestimmungen des Anbieters.',
     },
     alternative: {
       index: 'Direkt Kontakt aufnehmen',
@@ -288,7 +287,7 @@ export const de = {
     cta: {
       eyebrow: 'Terminwunsch',
       title: 'Lieber direkt online?',
-      text: 'Die Online-Buchung wird in Kürze verfügbar sein. Bis dahin übermitteln Sie Ihren Terminwunsch gern telefonisch oder per E-Mail.',
+      text: 'Die Online-Buchung ist verfügbar. Wählen Sie direkt einen freien Termin aus – oder übermitteln Sie Ihren Terminwunsch telefonisch oder per E-Mail.',
     },
   },
 
@@ -537,15 +536,15 @@ export const de = {
           ],
         },
         {
-          heading: '7. Online-Terminbuchung über Thevea',
+          heading: '7. Online-Terminbuchung',
           body: [
             [
-              'Geplant ist ein externer Link zur Terminbuchung über Thevea. Beim Anklicken des Links verlassen Sie unsere Website; auf der Zielseite gelten die dortigen Datenschutzinformationen. Für die Verarbeitung von Termin- und gegebenenfalls Gesundheitsdaten im Rahmen der Behandlung kommen Art. 6 Abs. 1 lit. b und Art. 9 Abs. 2 lit. h DSGVO in Betracht, soweit die Voraussetzungen vorliegen.',
+              'Die Online-Terminbuchung erfolgt über einen externen Anbieter unter der Adresse remotiotermine.odweb.page. Beim Anklicken des Buchungslinks verlassen Sie unsere Website; auf der Zielseite gelten die dortigen Datenschutzinformationen. Für die Verarbeitung von Termin- und gegebenenfalls Gesundheitsdaten im Rahmen der Behandlung kommen Art. 6 Abs. 1 lit. b und Art. 9 Abs. 2 lit. h DSGVO in Betracht, soweit die Voraussetzungen vorliegen.',
             ],
             [
               {
                 placeholder:
-                  'Konkreter Betreiber, Datenempfänger, Vertragsgestaltung, Speicherdauer und technische Einbindung sind vor Veröffentlichung zu prüfen und zu ergänzen.',
+                  'Betreiber des Buchungsportals, Datenempfänger, Vertragsgestaltung, Speicherdauer und technische Einbindung sind vor Veröffentlichung zu prüfen und zu ergänzen.',
               },
             ],
           ],
@@ -673,7 +672,7 @@ export const de = {
             [
               {
                 placeholder:
-                  'DomainFactory-Vertrags- und Logdaten einschließlich Speicherfristen; Thevea-Betreiber und Datenflüsse; Cookie-/Tracking-Konfiguration und Widerruf; externe Schriftarten, Videos und sonstige Dienste; etwaige Drittlandübermittlungen; technische HTTPS-Einrichtung; Richtigkeit der Aussagen zu automatisierten Entscheidungen.',
+                  'DomainFactory-Vertrags- und Logdaten einschließlich Speicherfristen; Betreiber und Datenflüsse der externen Terminbuchung (remotiotermine.odweb.page); Cookie-/Tracking-Konfiguration und Widerruf; externe Schriftarten, Videos und sonstige Dienste; etwaige Drittlandübermittlungen; technische HTTPS-Einrichtung; Richtigkeit der Aussagen zu automatisierten Entscheidungen.',
               },
             ],
             [
