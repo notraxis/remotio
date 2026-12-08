@@ -1204,20 +1204,35 @@ h3 {
 
 .legal-hero {
   border-bottom: 1px solid var(--line);
-  padding-block: clamp(3.5rem, 6vw, 5.5rem);
+  padding-block: clamp(2.25rem, 4vw, 3.5rem);
+}
+
+.legal-hero .eyebrow {
+  color: var(--reed);
+  font-size: 0.82rem;
+  letter-spacing: 0.18em;
+}
+
+.legal-hero .eyebrow::before {
+  width: 3.25rem;
 }
 
 .legal-hero__inner {
   display: grid;
-  max-width: 58rem;
   justify-items: start;
-  gap: 1.3rem;
+  gap: clamp(1.1rem, 1.7vw, 1.35rem);
+}
+
+.legal-hero h1 {
+  font-size: clamp(3.3rem, 6.4vw, 6.6rem);
+  line-height: 0.94;
 }
 
 .legal-hero p:not(.eyebrow) {
   max-width: 42rem;
   color: rgba(39, 41, 43, 0.72);
-  font-size: 1.2rem;
+  font-size: clamp(1.1rem, 1.6vw, 1.35rem);
+  line-height: 1.5;
 }
 
 .legal-hero__inner > span {
@@ -1230,7 +1245,7 @@ h3 {
   grid-template-columns: minmax(13rem, 0.5fr) minmax(0, 1.4fr);
   align-items: start;
   gap: clamp(2rem, 4vw, 3.5rem);
-  padding-block: clamp(2.5rem, 4.5vw, 4.5rem);
+  padding-block: clamp(2.25rem, 4vw, 3.5rem);
 }
 
 .legal-sidebar {
@@ -1617,7 +1632,8 @@ h3 {
   }
 
   .home-hero__inner,
-  .page-hero__content {
+  .page-hero__content,
+  .legal-hero__inner {
     gap: 1rem;
   }
 
