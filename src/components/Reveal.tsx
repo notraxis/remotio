@@ -10,7 +10,9 @@ type RevealProps = {
 export function Reveal({ children, className = '', delay = 0 }: RevealProps) {
   const elementRef = useRef<HTMLDivElement>(null)
   const [isVisible, setIsVisible] = useState(
-    () => window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+    () =>
+      typeof window === 'undefined' ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches,
   )
 
   useEffect(() => {
@@ -45,6 +47,7 @@ export function Reveal({ children, className = '', delay = 0 }: RevealProps) {
       ref={elementRef}
       className={`reveal ${isVisible ? 'is-visible' : ''} ${className}`.trim()}
       style={style}
+      suppressHydrationWarning
     >
       {children}
     </div>
