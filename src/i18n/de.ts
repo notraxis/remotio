@@ -153,12 +153,12 @@ export const de = {
       title: 'Ein Blick in die Praxis.',
       items: [
         {
-          src: '/Beinpresse.jpeg',
-          alt: 'Beinpresse im Trainingsbereich der Praxis',
-        },
-        {
           src: '/Kettlebell.jpeg',
           alt: 'Kettlebell für das Krafttraining in der Praxis',
+        },
+        {
+          src: '/Beinpresse.jpeg',
+          alt: 'Beinpresse im Trainingsbereich der Praxis',
         },
         {
           src: '/Wartezimmer.jpeg',
