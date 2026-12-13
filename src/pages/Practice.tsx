@@ -69,29 +69,6 @@ export default function Practice() {
         </div>
       </section>
 
-      <section className="section">
-        <div className="container">
-          <div className="section-heading">
-            <div>
-              <p className="section-index">{t('practice.gallery.index')}</p>
-              <h2>{t('practice.gallery.title')}</h2>
-            </div>
-          </div>
-          <div className="practice-gallery">
-            {gallery.map((image, index) => (
-              <Reveal key={image.src} delay={index * 70}>
-                <MediaPlaceholder
-                  label={image.alt}
-                  alt={image.alt}
-                  src={image.src}
-                  variant="practice"
-                />
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <section className="section section--tint">
         <div className="container">
           <div className="section-heading">
@@ -121,6 +98,29 @@ export default function Practice() {
                     </div>
                   </div>
                 </article>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <div className="section-heading">
+            <div>
+              <p className="section-index">{t('practice.gallery.index')}</p>
+              <h2>{t('practice.gallery.title')}</h2>
+            </div>
+          </div>
+          <div className="practice-gallery">
+            {gallery.map((image, index) => (
+              <Reveal key={image.src} delay={index * 70}>
+                <MediaPlaceholder
+                  label={image.alt}
+                  alt={image.alt}
+                  src={image.src}
+                  variant="practice"
+                />
               </Reveal>
             ))}
           </div>
