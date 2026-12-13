@@ -1,9 +1,12 @@
+import type { CSSProperties } from 'react'
+
 type MediaPlaceholderProps = {
   label: string
   caption?: string
   variant?: 'movement' | 'team' | 'practice'
   src?: string
   alt?: string
+  objectPosition?: string
 }
 
 export function MediaPlaceholder({
@@ -12,11 +15,17 @@ export function MediaPlaceholder({
   variant = 'movement',
   src,
   alt,
+  objectPosition,
 }: MediaPlaceholderProps) {
   return (
     <figure className={`media-placeholder media-placeholder--${variant}`}>
       <div
         className="media-placeholder__visual"
+        style={
+          objectPosition
+            ? ({ '--media-object-position': objectPosition } as CSSProperties)
+            : undefined
+        }
         role={src ? undefined : 'img'}
         aria-hidden={src ? true : undefined}
         aria-label={src ? undefined : label}

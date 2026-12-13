@@ -9,6 +9,7 @@ import { RichText } from '../components/RichText'
 
 export default function Practice() {
   const team = t('team.members')
+  const gallery = t('practice.gallery.items')
 
   return (
     <>
@@ -32,8 +33,10 @@ export default function Practice() {
           <Reveal className="practice-story__media">
             <MediaPlaceholder
               label={t('media.practice.label')}
+              alt={t('media.practice.alt')}
               caption={t('media.practice.caption')}
               variant="practice"
+              src="/Behandlung_1.jpeg"
             />
           </Reveal>
           <div className="practice-story__text">
@@ -66,6 +69,29 @@ export default function Practice() {
         </div>
       </section>
 
+      <section className="section">
+        <div className="container">
+          <div className="section-heading">
+            <div>
+              <p className="section-index">{t('practice.gallery.index')}</p>
+              <h2>{t('practice.gallery.title')}</h2>
+            </div>
+          </div>
+          <div className="practice-gallery">
+            {gallery.map((image, index) => (
+              <Reveal key={image.src} delay={index * 70}>
+                <MediaPlaceholder
+                  label={image.alt}
+                  alt={image.alt}
+                  src={image.src}
+                  variant="practice"
+                />
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="section section--tint">
         <div className="container">
           <div className="section-heading">
@@ -80,12 +106,19 @@ export default function Practice() {
                 <article className="team-card">
                   <MediaPlaceholder
                     label={t('media.team.label', { number: index + 1 })}
+                    alt={person.photoAlt}
+                    src={person.photo}
+                    objectPosition={person.photoPosition}
                     variant="team"
                   />
                   <div className="team-card__info">
                     <p>{person.role}</p>
                     <h3>{person.name}</h3>
-                    <span>{person.focus}</span>
+                    <div className="team-card__bio">
+                      {person.bio.map((paragraph) => (
+                        <p key={paragraph}>{paragraph}</p>
+                      ))}
+                    </div>
                   </div>
                 </article>
               </Reveal>

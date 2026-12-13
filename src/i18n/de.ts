@@ -46,6 +46,7 @@ export const de = {
   media: {
     practice: {
       label: 'Foto der Praxis',
+      alt: 'Heller Behandlungsraum der Physiotherapiepraxis re:motio',
       caption:
         'Heller, ruhiger Behandlungsraum mit Platz für eine persönliche Behandlung.',
     },
@@ -146,6 +147,24 @@ export const de = {
     team: {
       index: 'Das Team',
       title: 'Menschen, die zuhören.',
+    },
+    gallery: {
+      index: 'Einblicke',
+      title: 'Ein Blick in die Praxis.',
+      items: [
+        {
+          src: '/Beinpresse.jpeg',
+          alt: 'Beinpresse im Trainingsbereich der Praxis',
+        },
+        {
+          src: '/Kettlebell.jpeg',
+          alt: 'Kettlebell für das Krafttraining in der Praxis',
+        },
+        {
+          src: '/Wartezimmer.jpeg',
+          alt: 'Wartezimmer der Physiotherapiepraxis re:motio',
+        },
+      ],
     },
     cta: {
       eyebrow: 'Bewegung ist Ihre Stärke. Wir bringen sie zurück.',
@@ -294,15 +313,26 @@ export const de = {
   team: {
     members: [
       {
-        name: 'Name folgt',
-        role: 'Physiotherapie',
-        focus: 'Schwerpunkte und Qualifikationen werden ergänzt.',
+        name: 'Jörg Kraus',
+        role: 'Inhaber & Physiotherapeut',
+        bio: [
+          'Seit 2011 bin ich staatlich anerkannter Physiotherapeut mit langjähriger Berufserfahrung und zahlreichen Fortbildungen.',
+          'Bei re:motio – Physiotherapie verbinde ich moderne, wissenschaftlich fundierte Behandlungsansätze mit aktiver Therapie und individueller Betreuung. Mein Ziel ist es, Beschwerden nachhaltig zu lindern sowie Ihre Beweglichkeit, Leistungsfähigkeit und Lebensqualität zu verbessern.',
+        ],
+        photo: '/Joerg.jpeg',
+        photoAlt: 'Porträt von Jörg Kraus',
+        photoPosition: '50% 50%',
       },
       {
-        name: 'Name folgt',
-        role: 'Physiotherapie',
-        focus:
-          'Persönliche Vorstellung und behandlungsbezogene Schwerpunkte folgen.',
+        name: 'Nadja Kraus',
+        role: 'Praxisorganisation & Verwaltung',
+        bio: [
+          'Als gelernte Krankenschwester bringe ich medizinisches Fachwissen und langjährige Erfahrung im Umgang mit Patientinnen und Patienten mit.',
+          'Bei re:motio – Physiotherapie kümmere ich mich um Terminvergabe, Verwaltung, Abrechnung und Organisation. Als erste Ansprechpartnerin stehe ich Ihnen bei Fragen rund um Ihre Termine und Verordnungen gerne zur Seite – damit Sie sich von Anfang an gut aufgehoben fühlen.',
+        ],
+        photo: '/Nadja.jpeg',
+        photoAlt: 'Porträt von Nadja Kraus',
+        photoPosition: '50% 75%',
       },
     ],
   },
