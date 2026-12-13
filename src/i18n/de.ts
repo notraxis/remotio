@@ -154,6 +154,10 @@ export const de = {
       title: 'Ein Blick in die Praxis.',
       items: [
         {
+          src: '/Behandlung_1.jpeg',
+          alt: 'Heller Behandlungsraum der Physiotherapiepraxis re:motio',
+        },
+        {
           src: '/Kettlebell.jpeg',
           alt: 'Kettlebell für das Krafttraining in der Praxis',
         },

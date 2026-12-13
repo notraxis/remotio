@@ -28,47 +28,6 @@ export default function Practice() {
         description={t('practice.hero.description')}
       />
 
-      <section className="section">
-        <div className="container practice-story">
-          <Reveal className="practice-story__media">
-            <MediaPlaceholder
-              label={t('media.practice.label')}
-              alt={t('media.practice.alt')}
-              caption={t('media.practice.caption')}
-              variant="practice"
-              src="/Behandlung_1.jpeg"
-            />
-          </Reveal>
-          <div className="practice-story__text">
-            <Reveal>
-              <p className="section-index">{t('practice.story.index')}</p>
-            </Reveal>
-            <Reveal delay={70}>
-              <h2>{t('practice.story.title')}</h2>
-              <p>
-                <RichText parts={t('practice.story.audience')} />
-              </p>
-              <p>
-                <RichText parts={t('practice.story.method')} />
-              </p>
-            </Reveal>
-            <Reveal delay={120}>
-              <ul
-                className="chip-list"
-                aria-label={t('practice.story.chipsLabel')}
-              >
-                {t('practice.story.audiences').map((audience) => (
-                  <li key={audience}>{audience}</li>
-                ))}
-              </ul>
-            </Reveal>
-            <Reveal delay={160}>
-              <p className="statement">{t('practice.story.statement')}</p>
-            </Reveal>
-          </div>
-        </div>
-      </section>
-
       <section className="section section--tint">
         <div className="container">
           <div className="section-heading">
@@ -105,6 +64,38 @@ export default function Practice() {
       </section>
 
       <section className="section">
+        <div className="container practice-story">
+          <div className="practice-story__text">
+            <Reveal>
+              <p className="section-index">{t('practice.story.index')}</p>
+            </Reveal>
+            <Reveal delay={70}>
+              <h2>{t('practice.story.title')}</h2>
+              <p>
+                <RichText parts={t('practice.story.audience')} />
+              </p>
+              <p>
+                <RichText parts={t('practice.story.method')} />
+              </p>
+            </Reveal>
+            <Reveal delay={120}>
+              <ul
+                className="chip-list"
+                aria-label={t('practice.story.chipsLabel')}
+              >
+                {t('practice.story.audiences').map((audience) => (
+                  <li key={audience}>{audience}</li>
+                ))}
+              </ul>
+            </Reveal>
+            <Reveal delay={160}>
+              <p className="statement">{t('practice.story.statement')}</p>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
+      <section className="section section--tint">
         <div className="container">
           <div className="section-heading">
             <div>
