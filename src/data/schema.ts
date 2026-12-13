@@ -50,17 +50,22 @@ function serviceCatalog() {
 }
 
 function physiotherapy() {
+  const team = t('team.members')
+
   return {
     '@type': 'Physiotherapy',
     '@id': `${site.url}/#physiotherapy`,
     name: `${site.name} Physiotherapie`,
     alternateName: site.name,
     url: site.url,
-    image: `${site.url}/logo.png`,
+    image: `${site.url}/og-image.png`,
     logo: `${site.url}/logo.png`,
     telephone: site.contact.phoneDisplay,
     email: site.contact.email,
     priceRange: '€€',
+    currenciesAccepted: 'EUR',
+    paymentAccepted: 'Barzahlung, EC-Karte',
+    medicalSpecialty: 'Physiotherapy',
     address: {
       '@type': 'PostalAddress',
       streetAddress: site.contact.street,
@@ -73,6 +78,16 @@ function physiotherapy() {
       latitude: site.geo.lat,
       longitude: site.geo.lng,
     },
+    founder: {
+      '@type': 'Person',
+      name: team[0].name,
+      jobTitle: team[0].role,
+    },
+    employee: team.map((person) => ({
+      '@type': 'Person',
+      name: person.name,
+      jobTitle: person.role,
+    })),
     areaServed: site.areaServed.map((name) => ({ '@type': 'City', name })),
     sameAs: [site.social.instagram.url],
     openingHoursSpecification: openingHours(),

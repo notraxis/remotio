@@ -12,6 +12,7 @@ export default function Home() {
       <PageMeta
         title={t('home.meta.title')}
         description={t('home.meta.description')}
+        brandFirst
       />
       <section className="home-hero">
         <div className="container home-hero__inner">

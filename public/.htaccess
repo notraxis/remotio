@@ -1,21 +1,34 @@
 # Apache-Konfiguration für das Static-Hosting (z. B. DomainFactory).
 # Wird beim Build unverändert in dist/ übernommen.
 
-Options -Indexes
+Options -Indexes -MultiViews
 DirectoryIndex index.html
+DirectorySlash Off
 
 ErrorDocument 404 /404.html
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
-  # HTTP -> HTTPS (kanonische Domain ohne www)
+  # Kanonische Domain ohne www
   RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
   RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
 
+  # HTTP -> HTTPS
   RewriteCond %{HTTPS} off
   RewriteCond %{HTTP:X-Forwarded-Proto} !https
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # Kanonische URLs ohne abschliessenden Slash (z. B. /praxis/ -> /praxis)
+  RewriteCond %{REQUEST_URI} !^/$
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^(.*)/$ /$1 [L,R=301]
+
+  # Clean URLs: /praxis -> /praxis/index.html
+  RewriteCond %{REQUEST_URI} !^/$
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME}/index.html -f
+  RewriteRule ^(.*)$ /$1/index.html [L]
 </IfModule>
 
 <IfModule mod_headers.c>
@@ -38,6 +51,9 @@ ErrorDocument 404 /404.html
   ExpiresByType application/javascript "access plus 1 year"
   ExpiresByType font/woff2 "access plus 1 year"
   ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType image/avif "access plus 1 month"
   ExpiresByType image/svg+xml "access plus 1 month"
   ExpiresByType application/xml "access plus 1 day"
   ExpiresByType text/plain "access plus 1 day"

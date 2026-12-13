@@ -20,6 +20,7 @@ export const de = {
 
   meta: {
     titlePattern: '{page} | {name}',
+    titlePatternBrandFirst: '{name} | {page}',
     fallbackDescription:
       'Physiotherapie für mehr Beweglichkeit, weniger Beschwerden und einen belastbaren Körper.',
   },
@@ -57,9 +58,9 @@ export const de = {
 
   home: {
     meta: {
-      title: 'Physiotherapie',
+      title: 'Physiotherapie Tirschenreuth',
       description:
-        're:motio ist Ihre Physiotherapiepraxis für mehr Beweglichkeit, weniger Beschwerden und einen belastbaren Körper. Leistungen, Team und Terminbuchung.',
+        're:motio ist Ihre Physiotherapiepraxis in Tirschenreuth für mehr Beweglichkeit, weniger Beschwerden und einen belastbaren Körper. Leistungen, Team und Terminbuchung.',
     },
     hero: {
       eyebrow: 'Physiotherapie in Bewegung',
@@ -108,7 +109,7 @@ export const de = {
     meta: {
       title: 'Praxis & Team',
       description:
-        're:motio bedeutet zurück zur Bewegung: Physiotherapie für alle, die beweglicher, stärker und selbstständiger werden möchten. Lernen Sie unsere Praxis und unser Team kennen.',
+        're:motio bedeutet zurück zur Bewegung: Physiotherapie in Tirschenreuth für alle, die beweglicher, stärker und selbstständiger werden möchten. Lernen Sie unsere Praxis und unser Team kennen.',
     },
     hero: {
       eyebrow: 'Praxis & Team',
@@ -177,7 +178,7 @@ export const de = {
     meta: {
       title: 'Leistungen',
       description:
-        'Unsere Physiotherapie in der Übersicht: Krankengymnastik, Manuelle Therapie, KGG, Manuelle Lymphdrainage, Massage, Elektrotherapie, Ultraschall, Wärmetherapie, Kinesiotape und Hausbesuche.',
+        'Physiotherapie in Tirschenreuth im Überblick: Krankengymnastik, Manuelle Therapie, KGG, Manuelle Lymphdrainage, Massage, Elektrotherapie, Ultraschall, Wärmetherapie, Kinesiotape und Hausbesuche.',
     },
     hero: {
       eyebrow: 'Leistungen',
@@ -253,7 +254,7 @@ export const de = {
     meta: {
       title: 'Termin buchen',
       description:
-        'Termin online oder telefonisch bei der Physiotherapiepraxis re:motio vereinbaren.',
+        'Termin online oder telefonisch bei der Physiotherapiepraxis re:motio in Tirschenreuth vereinbaren.',
     },
     hero: {
       eyebrow: 'Termine',
@@ -285,7 +286,7 @@ export const de = {
     meta: {
       title: 'Kontakt',
       description:
-        'Kontaktieren Sie die Physiotherapiepraxis re:motio für Telefon, E-Mail, Praxisadresse und Öffnungszeiten.',
+        'Kontaktieren Sie die Physiotherapiepraxis re:motio in Tirschenreuth: Telefon, E-Mail, Praxisadresse und Öffnungszeiten.',
     },
     hero: {
       eyebrow: 'Kontakt',
@@ -376,9 +377,9 @@ export const de = {
             'Anschrift',
             `${site.contact.street}, ${site.contact.postalCode} ${site.contact.city}, Deutschland`,
           ],
-          ['Telefon', '09631 7259432'],
+          ['Telefon', '+49 9631 7259432'],
           ['E-Mail', site.contact.email],
-          ['Website', 'www.remotio-physio.de'],
+          ['Website', 'https://remotio-physio.de'],
         ],
       },
       sections: [
@@ -491,9 +492,9 @@ export const de = {
             [
               `${site.contact.street}, ${site.contact.postalCode} ${site.contact.city}, Deutschland`,
             ],
-            ['Telefon: 09631 7259432'],
+            ['Telefon: +49 9631 7259432'],
             [`E-Mail: ${site.contact.email}`],
-            ['Website: www.remotio-physio.de'],
+            ['Website: https://remotio-physio.de'],
             [
               'Bei Fragen zum Datenschutz oder zur Ausübung Ihrer Rechte können Sie sich an die genannten Kontaktdaten wenden.',
             ],

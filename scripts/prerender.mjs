@@ -31,8 +31,10 @@ function stripManagedHead(template) {
     .replace(/<link\s+rel="canonical"[^>]*>\s*/gi, '')
 }
 
-function buildHead({ title, description, url, image, siteName, noindex }) {
-  const pageTitle = escapeHtml(`${title} | ${siteName}`)
+function buildHead({ title, description, url, image, siteName, noindex, brandFirst }) {
+  const pageTitle = escapeHtml(
+    brandFirst ? `${siteName} | ${title}` : `${title} | ${siteName}`,
+  )
   return [
     `<title>${pageTitle}</title>`,
     `<meta name="description" content="${escapeHtml(description)}" />`,
@@ -45,6 +47,9 @@ function buildHead({ title, description, url, image, siteName, noindex }) {
     `<meta property="og:title" content="${pageTitle}" />`,
     `<meta property="og:description" content="${escapeHtml(description)}" />`,
     `<meta property="og:image" content="${escapeHtml(image)}" />`,
+    `<meta property="og:image:width" content="1200" />`,
+    `<meta property="og:image:height" content="630" />`,
+    `<meta property="og:image:alt" content="${pageTitle}" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
     `<meta name="twitter:title" content="${pageTitle}" />`,
     `<meta name="twitter:description" content="${escapeHtml(description)}" />`,

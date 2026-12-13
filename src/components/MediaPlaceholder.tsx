@@ -27,7 +27,6 @@ export function MediaPlaceholder({
             : undefined
         }
         role={src ? undefined : 'img'}
-        aria-hidden={src ? true : undefined}
         aria-label={src ? undefined : label}
       >
         {src ? (

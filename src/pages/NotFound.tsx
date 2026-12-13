@@ -8,6 +8,7 @@ export default function NotFound() {
       <PageMeta
         title={t('notFound.meta.title')}
         description={t('notFound.meta.description')}
+        noindex
       />
       <section className="not-found">
         <div className="container not-found__inner">

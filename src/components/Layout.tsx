@@ -9,8 +9,8 @@ function Brand() {
     <Link className="brand" to="/" aria-label={t('a11y.brandHome', { name: site.name })}>
       <img
         src="/logo_transparent.png"
-        width="2170"
-        height="725"
+        width="800"
+        height="267"
         alt={t('a11y.brandAlt', { name: site.name })}
       />
     </Link>
@@ -99,8 +99,8 @@ function Footer() {
           <img
             className="site-footer__logo"
             src="/logo_transparent.png"
-            width="2170"
-            height="725"
+            width="800"
+            height="267"
             alt={site.name}
           />
           <p>{t('footer.claim')}</p>

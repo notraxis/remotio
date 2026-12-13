@@ -7,12 +7,14 @@ import { t } from './i18n'
 type RouteMeta = {
   readonly title: string
   readonly description: string
+  readonly brandFirst?: boolean
 }
 
 const metaByPath: Record<string, RouteMeta> = {
   '/': {
     title: t('home.meta.title'),
     description: t('home.meta.description'),
+    brandFirst: true,
   },
   '/praxis': {
     title: t('practice.meta.title'),
@@ -60,5 +62,5 @@ export function getMeta(path: string): RouteMeta {
 export const siteInfo = {
   name: site.name,
   url: site.url,
-  image: `${site.url}/logo.png`,
+  image: `${site.url}/og-image.png`,
 }
