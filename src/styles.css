@@ -929,6 +929,11 @@ h3 {
   gap: 1.5rem;
 }
 
+.practice-story__text > .reveal {
+  display: grid;
+  gap: 1.5rem;
+}
+
 .practice-story__text .lead {
   max-width: 40rem;
 }
@@ -1469,10 +1474,19 @@ h3 {
     gap: 1.5rem;
     overflow-y: auto;
     overscroll-behavior: contain;
-    border-top: 1px solid var(--line);
     background: var(--shell);
     padding: 2rem max(1.5rem, calc((100vw - var(--container)) / 2))
       max(2rem, env(safe-area-inset-bottom));
+  }
+
+  .site-header.is-open {
+    background: var(--shell);
+  }
+
+  .site-header.is-open::before {
+    background: var(--shell);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
   }
 
   .site-header.is-open .main-navigation {
@@ -1483,7 +1497,6 @@ h3 {
   .main-navigation__links {
     display: grid;
     gap: 0;
-    border-top: 1px solid var(--line);
   }
 
   .nav-link {
