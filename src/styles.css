@@ -1252,6 +1252,8 @@ h3 {
 .legal-hero h1 {
   font-size: clamp(3.3rem, 6.4vw, 6.6rem);
   line-height: 0.94;
+  overflow-wrap: break-word;
+  hyphens: auto;
 }
 
 .legal-hero p:not(.eyebrow) {
@@ -1608,6 +1610,10 @@ h3 {
   .practice-story__media {
     position: static;
     max-width: 32rem;
+  }
+
+  .legal-sidebar {
+    position: static;
   }
 
   .team-grid {
